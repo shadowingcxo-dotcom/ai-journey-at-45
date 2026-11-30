@@ -1,7 +1,7 @@
 # 学习进度与作品登记
 
 当前：R2-EP001 练习验收通过。已验收 1/100，EP002 已录制，标题清理已验证，必填字段校验待补。十集独立能力测试待 EP010。
-GitHub：[公开学习仓库](https://github.com/shadowingcxo-dotcom/ai-journey-at-45)。YouTube：[新版播放列表](https://www.youtube.com/playlist?list=PLLz27318Rnzk)。EP001 已提交，YouTube 正在处理。
+GitHub：[公开学习仓库](https://github.com/shadowingcxo-dotcom/ai-journey-at-45)。YouTube：[AI 与软件开发笔记](https://www.youtube.com/playlist?list=PLLz27318Rnzk)。EP001 已提交，YouTube 正在处理。
 
 学习状态按「待开始 → 练习中 → 已验收」更新；可标记「需补练」。每行保留英文笔记、源码或提交、作品与验收结果；视频独立记待录、已录、已排队或公开链接。每次验收同步更新页首统计。
 
@@ -97,7 +97,7 @@ GitHub：[公开学习仓库](https://github.com/shadowingcxo-dotcom/ai-journey-
 | EP088 | 测量负载和成本并说明取舍 | 待开始 | — | — | — | 待录 |
 | EP089 | 整理 Linux 与云部署运行手册、变更记录、事件时间线和交接材料 | 待开始 | — | — | — | 待录 |
 | EP090 | 能力测试与复盘：接入新调用方，验证租户隔离、告警、恢复和英文交接 | 待开始 | — | — | — | 待录 |
-| EP091 | 将开发、技术支持、业务系统岗位职责映射到作品，核对 NOC 21221 与 22221 | 待开始 | — | — | — | 待录 |
+| EP091 | 将开发、技术支持和业务系统的职责映射到作品，核对岗位分类和对应证据 | 待开始 | — | — | — | 待录 |
 | EP092 | 限时完成数据结构题并解释复杂度 | 待开始 | — | — | — | 待录 |
 | EP093 | 现场调试陌生代码并用 SQL、API 或日志验证根因，给出英文客户更新 | 待开始 | — | — | — | 待录 |
 | EP094 | 估算容量并设计内部审批系统 | 待开始 | — | — | — | 待录 |
