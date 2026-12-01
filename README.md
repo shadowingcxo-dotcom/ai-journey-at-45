@@ -1,10 +1,27 @@
-# AI 与软件开发笔记
+# From 45
+
+Learn · Experiment · Grow
+
+从 45 岁开始，持续学习、实验和记录。
+
+| 学习路线 | 进度入口 | 视频 |
+|---|---|---|
+| AI & Software Development · AI 与软件开发 | [100 集目录](ROADMAP.md) · [学习进度](PROGRESS.md) | [AI 与软件开发笔记](https://www.youtube.com/playlist?list=PLLz27318Rnzk) |
+| Robotics Exploration · 机器人探索 | [探索路线](robotics/README.md) · [学习进度](robotics/PROGRESS.md) · [RE001 已准备，待启动](robotics/sessions/re001/README.md) | [Robotics Exploration｜机器人探索](https://www.youtube.com/playlist?list=PLaUiR67_qcQ0) |
+
+两条路线分别记录学习进度、代码、实验、笔记和视频。共用的能力和成果通过链接引用。
+
+## [Learning Resources · 学习资源库](resources/README.md)
+
+两条路线共用的第三个项目模块。按分类查找课程、技术文档、论文、视频、开源代码和硬件资料。首批收录 Stanford CS329Z、Hugging Face Robotics / LeRobot 和 Seeed Studio。
+
+## AI 与软件开发笔记
 
 From 45 的 AI 与软件开发学习记录。这里整理每集的代码、练习结果和英文笔记。公开视频以中文为主，并提供英文标题和简介。
 
 ## 从哪里开始
 
-[100集课程目录](ROADMAP.md) · [进度与作品登记](PROGRESS.md) · [EP001 动手课](episodes/ep001/README.md) · [下一集 EP002](ROADMAP.md#下一集-ep002)
+[100集课程目录](ROADMAP.md) · [进度与作品登记](PROGRESS.md) · [EP001 动手课](episodes/ep001/README.md)
 
 主线项目是企业工单与业务审批工作台，覆盖客户报障、分派、诊断、升级、恢复和审批，也加入带人工确认的 AI 建议。第二个项目是独立的自助故障诊断与知识库，再把两个项目确实共用的接口抽成共享能力。企业案例可以取材于真实 IT 项目、企业运营和 OutSystems 工作流。公开材料使用合成数据和匿名化流程，并注明模拟场景、AI 协助及本人完成的部分。
 
