@@ -8,9 +8,9 @@ GitHub：[公开学习仓库](https://github.com/shadowingcxo-dotcom/ai-journey-
 | 集数 | 任务 | 学习状态 | 英文笔记 | 源码 / 提交 | 作品或验收结果 | 视频 |
 |---|---|---|---|---|---|---|
 | EP001 | 校验请求标题，解释第一个失败测试 | 已验收 | [英文笔记](episodes/ep001/notes.md) | [实现](episodes/ep001/request_title.py) · [测试](episodes/ep001/test_request_title.py) | 学习者编写实现和附加用例，提示后四项测试通过 | 已提交 · 18 分 27 秒 · 待处理确认 |
-| EP002 | 把技术支持工单表示为 Python 字典，复用标题校验并检查必填字段 | 练习中 | [英文笔记](episodes/ep002/notes.md) | [工单练习](episodes/ep002/ticket_demo.py) | 工单字典和标题清理已跑通；必填字段校验待补 | 已停录，待核对 |
-| EP003 | 用函数拆开解析与业务判断 | 已验收 | [英文笔记](episodes/ep003/notes.md) | [ID 校验](episodes/ep003/validate_reporter_id.py) | 纯数字、缺少、空白、含字母四个样例符合预期 | 已停录，待核对 |
-| EP004 | 从 JSON 读取合成工单，隔离坏记录并写复现步骤 | 已验收 | [英文笔记](episodes/ep004/notes.md) | [导入脚本](episodes/ep004/import_tickets.py) · [合成工单](episodes/ep004/tickets.json) | 引导实操：两条有效，一条缺少 ID 待补正，已记录复现步骤 | 已录制，待核对 |
+| EP002 | 把技术支持工单表示为 Python 字典，复用标题校验并检查必填字段 | 练习中 | [英文笔记](episodes/ep002/notes.md) | [工单练习](episodes/ep002/ticket_demo.py) | 工单字典和标题清理已跑通；必填字段校验待补 | 已排队 |
+| EP003 | 用函数拆开解析与业务判断 | 已验收 | [英文笔记](episodes/ep003/notes.md) | [ID 校验](episodes/ep003/validate_reporter_id.py) | 纯数字、缺少、空白、含字母四个样例符合预期 | 已排队 |
+| EP004 | 从 JSON 读取合成工单，隔离坏记录并写复现步骤 | 已验收 | [英文笔记](episodes/ep004/notes.md) | [导入脚本](episodes/ep004/import_tickets.py) · [合成工单](episodes/ep004/tickets.json) | 引导实操：两条有效，一条缺少 ID 待补正，已记录复现步骤 | 已排队 |
 | EP005 | 用 argparse 实现工单导入 CLI，支持只校验模式 | 待开始 | — | — | — | 待录 |
 | EP006 | 用 Git 分支提交并审阅一次变更 | 待开始 | — | — | — | 待录 |
 | EP007 | 用异常与退出码区分输入、文件和运行错误，写英文故障摘要 | 待开始 | — | — | — | 待录 |
