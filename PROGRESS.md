@@ -11,7 +11,7 @@ GitHub：[公开学习仓库](https://github.com/shadowingcxo-dotcom/ai-journey-
 | EP002 | 把技术支持工单表示为 Python 字典，复用标题校验并检查必填字段 | 练习中 | [英文笔记](episodes/ep002/notes.md) | [工单练习](episodes/ep002/ticket_demo.py) | 工单字典和标题清理已跑通；必填字段校验待补 | 已排队 |
 | EP003 | 用函数拆开解析与业务判断 | 已验收 | [英文笔记](episodes/ep003/notes.md) | [ID 校验](episodes/ep003/validate_reporter_id.py) | 纯数字、缺少、空白、含字母四个样例符合预期 | 已排队 |
 | EP004 | 从 JSON 读取合成工单，隔离坏记录并写复现步骤 | 已验收 | [英文笔记](episodes/ep004/notes.md) | [导入脚本](episodes/ep004/import_tickets.py) · [合成工单](episodes/ep004/tickets.json) | 引导实操：两条有效，一条缺少 ID 待补正，已记录复现步骤 | 已排队 |
-| EP005 | 用 argparse 实现工单导入 CLI，支持只校验模式 | 已验收 | [英文笔记](episodes/ep005/notes.md) | [导入 CLI](episodes/ep005/import_tickets.py) | 学习者亲手运行参数读取与只校验；助手实现并验证写入分支 | 录像待核对 |
+| EP005 | 用 argparse 实现工单导入 CLI，支持只校验模式 | 已验收 | [英文笔记](episodes/ep005/notes.md) | [导入 CLI](episodes/ep005/import_tickets.py) | 学习者亲手运行参数读取与只校验；助手实现并验证写入分支 | 已排队 |
 | EP006 | 用 Git 分支提交并审阅一次变更 | 待开始 | — | — | — | 待录 |
 | EP007 | 用异常与退出码区分输入、文件和运行错误，写英文故障摘要 | 待开始 | — | — | — | 待录 |
 | EP008 | 给边界输入写参数化测试 | 待开始 | — | — | — | 待录 |
