@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RE003 · 机器人转到了吗？</title>
+  <style>
+    body {
+      min-height: 95vh;
+      display: grid;
+      place-items: center;
+      background: #f8f4eb;
+      color: #253f36;
+      font: 1.1rem system-ui, sans-serif;
+    }
+    main { width: min(90vw, 34rem); text-align: center; }
+    h1 { font-size: 1.55rem; }
+    .angles { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 2rem 0; }
+    .angle { font-size: 1.25rem; }
+    .arrow { font: bold 4rem/1.2 system-ui; transition: transform 200ms ease; }
+    button { padding: 0.55rem 0.95rem; margin: 1rem; font: inherit; }
+    @media (prefers-reduced-motion: reduce) { .arrow { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>RE003 · 机器人转到了吗？</h1>
+    <div class="angles">
+      <div>
+        目标角度
+        <div id="target-arrow" class="arrow" aria-hidden="true">↑</div>
+        <output id="target" class="angle">0°</output>
+      </div>
+      <div>
+        模拟实际角度
+        <div id="actual-arrow" class="arrow" aria-hidden="true">↑</div>
+        <output id="actual" class="angle">0°</output>
+      </div>
+    </div>
+    <label><input id="blocked" type="checkbox"> 模拟中途卡住</label>
+    <div><button id="turn" type="button">发送左转指令</button></div>
+  </main>
+  <script>
+    function showAngle(id, degrees) {
+      document.getElementById(id).textContent = `${degrees}°`;
+      document.getElementById(`${id}-arrow`).style.transform = `rotate(${degrees}deg)`;
+    }
+
+    document.getElementById("turn").addEventListener("click", () => {
+      const targetAngle = -90;
+      const actualAngle = document.getElementById("blocked").checked ? -45 : targetAngle;
+      showAngle("target", targetAngle);
+      showAngle("actual", actualAngle);
+    });
+  </script>
+</body>
+</html>

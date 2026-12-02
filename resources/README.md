@@ -11,7 +11,7 @@ Learn · Experiment · Grow
 | 资源 | 类别 | 来源 | 适用路线及入口 | 状态 |
 |---|---|---|---|---|
 | [Stanford CS329Z · Engineering AI Agents（Fall 2026）](stanford-cs329z-fall-2026.md) | 课程、讲义、视频、论文、作业、开源代码 | Stanford · Diyi Yang、Michael Ryan、John Yang | AI & Software Development 的 Agent、MCP 与评估；Robotics Exploration 的 Memory、Safety 与 Personal Agents | 已索引，待按需学习 |
-| [Hugging Face Robotics / LeRobot](hugging-face-lerobot.md) | 课程、技术文档、开源项目、数据集 | Hugging Face · LeRobot 团队及开源贡献者 | Robotics Exploration 的 RE001、模仿学习、仿真与 VLA；AI & Software Development 的数据、评估与多模态应用 | 已索引，RE001 待启动 |
+| [Hugging Face Robotics / LeRobot](hugging-face-lerobot.md) | 课程、技术文档、开源项目、数据集 | Hugging Face · LeRobot 团队及开源贡献者 | Robotics Exploration 的 RE001、模仿学习、仿真与 VLA；AI & Software Development 的数据、评估与多模态应用 | 已索引，已用于 RE001 |
 | [Seeed Studio](seeed-studio.md) | 硬件、技术文档、原型课程 | Seeed Studio（深圳矽递科技）及 Wiki 贡献者 | Robotics Exploration 的嵌入式、语音输入、边缘 AI 与原型；AI & Software Development 的设备接入参考 | 已索引，待按需学习 |
 
 ## 怎样新增和维护

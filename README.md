@@ -7,7 +7,7 @@ Learn · Experiment · Grow
 | 学习路线 | 进度入口 | 视频 |
 |---|---|---|
 | AI & Software Development · AI 与软件开发 | [100 集目录](ROADMAP.md) · [学习进度](PROGRESS.md) | [AI 与软件开发笔记](https://www.youtube.com/playlist?list=PLLz27318Rnzk) |
-| Robotics Exploration · 机器人探索 | [探索路线](robotics/README.md) · [学习进度](robotics/PROGRESS.md) · [RE001 已准备，待启动](robotics/sessions/re001/README.md) | [Robotics Exploration｜机器人探索](https://www.youtube.com/playlist?list=PLaUiR67_qcQ0) |
+| Robotics Exploration · 机器人探索 | [探索路线](robotics/README.md) · [学习进度](robotics/PROGRESS.md) · [RE001：从 LeRobot 示范开始](robotics/sessions/re001/README.md) | [Robotics Exploration｜机器人探索](https://www.youtube.com/playlist?list=PLaUiR67_qcQ0) |
 
 两条路线分别记录学习进度、代码、实验、笔记和视频。共用的能力和成果通过链接引用。
 
