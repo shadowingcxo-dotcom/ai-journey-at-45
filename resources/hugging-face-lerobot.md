@@ -6,7 +6,7 @@
 - 内容概要：从机器人基础和具身智能出发，用开源工具浏览和采集数据、训练或评估 policy，再按需要走向仿真与硬件。
 - 主要知识点：Embodied AI、observation、action、policy、teleoperation、imitation learning、VLA、simulation、软硬件集成。
 - 适用路线：Robotics Exploration 为主。AI & Software Development 可参考数据集、模型评估与多模态应用。
-- 学习状态：已索引，RE001 待启动。核对日期为 2026 年 12 月 1 日。
+- 学习状态：已用于 RE001 的 SO-101 观察及后续舵机练习。官方链接核对日期为 2026 年 12 月 1 日。
 
 | 官方入口 | 如何使用 |
 |---|---|
